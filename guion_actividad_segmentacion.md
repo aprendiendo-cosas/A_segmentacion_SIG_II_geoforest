@@ -3,9 +3,9 @@
 
 
 > + **_Tipo de material_**: <span style="display: inline-block; font-size: 12px; color: white; background-color: #8D26F5; border-radius: 5px; padding: 5px; font-weight: bold;"> Tarea</span>
->+ **_Versión_**: 2025-2026
+>+ **_Versión_**: 2026-2027
 >+ **_Asignatura_** : SIG II (Máster GEOFOREST). 
->+ **_Autores_**: Antonio J. Molina Herrera (o22mohea@uco.es) y Curro Bonet-García (fjbonet@uco.es)
+>+ **_Autores_**: Antonio J. Molina Herrera (o22mohea@uco.es), Antonio Jesús Ariza Salamanca (o32arsaa@uco.es) y Curro Bonet-García (fjbonet@uco.es)
 
 
 
@@ -44,7 +44,7 @@ Puedes trabajar en la zona afectada por el incendio de Sierra Bermeja, en la pro
 
 **1. Crear un flujograma (flujo de trabajo) con las variables y técnicas de integración que consideres adecuadas**
 
-Una parte importante del aprendizaje a adquirir consiste en construir un flujo de trabajo coherente a partir de las sesiones teórico-práticas que hemos realizado en la asignatura. Puedes basarte en el esquema inicial que se describe en la sesión introductoria ([aquí](https://rawcdn.githack.com/aprendiendo-cosas/Te_introduccion_SIG_II_geoforest/2024_2025/guion_introduccion_SIG_II_geoforest.html) el guión) o empezar uno tú mismo/a. Te sugerimos que uses la aplicación [draw.io](https://www.drawio.com/blog/diagrams-offline) para hacer el flujograma. 
+Una parte importante del aprendizaje a adquirir consiste en construir un flujo de trabajo coherente a partir de las sesiones teórico-práticas que hemos realizado en la asignatura. Te sugerimos que uses la aplicación [draw.io](https://www.drawio.com/blog/diagrams-offline) para hacer el flujograma. 
 
 Recuerda que los objetivos que hay en el flujo de trabajo tienen diferentes significados en función de su geometría:
 
@@ -58,7 +58,7 @@ Deberás de crear un flujograma con tu propuesta de procesos para satisfacer la 
 
 
 
-**2. Obtención de un mapa de biodiversidad de la Sierra Bermeja**
+**2. Obtención de un mapa de biodiversidad de la zona elegida**
 
 El hecho de que hablemos aquí de esta variable no quiere decir que debas de usarla obligatoriamente. Es tu elección. Aquí solo te damos indicaciones para que la consideres en tu estudio. Lo que sí tendrás que hacer es generar el mapa de biodiversidad de la zona que hayas elegido aunque no la uses para la segmentación. Para ello ten en cuenta lo siguiente:
 
@@ -69,6 +69,7 @@ El hecho de que hablemos aquí de esta variable no quiere decir que debas de usa
 
 
 
+- Como vimos en clase, los datos de GBIF tienen ciertos problemas para ser aplicados directamente en la generación de un mapa de diversidad usando el índice de Shannon. Tendrás que abordar alguno de los puntos débiles identificados (u otro nuevo) en este trabajo. No es necesario que lo resuelvas completamente. Bastas con que reflexiones sobre él y propongas opciones de mejora. Si consigues "curar" un poco el conjunto de datos, se tendrá en cuenta positivamente en la calificación.
 - Aplica el código de R que vimos en la sesión del mapa de biodiversidad (u otro mejorado que diseñes tú) para generar dicho mapa en la nueva zona de estudio. Tendrás que modificar ligeramente el código para que funcione en estas nuevas condiciones. Recuerda que necesitarás asignar a cada punto de GBIF el código del polígono del mapa de vegetación en el que se encuentra. Eso implica que cada polígono debe de tener un campo con valores únicos. Comprueba si esto es así y si no, genéralo tú. 
 - El resultado del script de R es un fichero de formas vectorial. Para usarlo en el ejercicio de segmentación del territorio, debe de estar en formato raster. Así que transfórmalo a un Raster con las siguientes características:
   - Formato tiff (geotiff)
@@ -110,7 +111,7 @@ Una vez realizados los pasos anteriores deberás de construir un documento que s
 
   
 
-Una vez elaborado el documento, súbelo a [este](https://moodle.uco.es/m2526/mod/assign/view.php?id=196609) enlace (también lo tienes en el Moodle de la asignatura). El plazo de entrega es hasta el **20 de enero de 2026 a las 23:59**.
+Una vez elaborado el documento, súbelo a [este](https://moodle.uco.es/m2627/mod/assign/view.php?id=186139) enlace (también lo tienes en el Moodle de la asignatura). El plazo de entrega es hasta el **30 de enero de 2027 a las 23:59**.
 
 
 
@@ -165,7 +166,7 @@ La calificación final del ejercicio se obtendrá de transformar la puntuación 
 
 ****
 
-[Aquí](https://github.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/archive/refs/tags/2025_2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+[Aquí](https://github.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/archive/refs/tags/2026_2027.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
 
 ****
 Haz click [aquí](https://github.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
