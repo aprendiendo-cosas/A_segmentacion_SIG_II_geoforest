@@ -7,7 +7,7 @@
 >+ **_Asignatura_** : SIG II (Máster GEOFOREST). 
 >+ **_Autores_**: Antonio J. Molina Herrera (o22mohea@uco.es), Antonio Jesús Ariza Salamanca (o32arsaa@uco.es) y Curro Bonet-García (fjbonet@uco.es)
 
-![portada]((https://raw.githubusercontent.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/main/imagenes/portada.png))
+![portada](https://raw.githubusercontent.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/2026_2027/imagenes/portada.png)
 
 
 ## Objetivos
@@ -62,10 +62,10 @@ Deberás de crear un flujograma con tu propuesta de procesos para satisfacer la 
 
 El hecho de que hablemos aquí de esta variable no quiere decir que debas de usarla obligatoriamente. Es tu elección. Aquí solo te damos indicaciones para que la consideres en tu estudio. **Lo que sí tendrás que hacer es generar el mapa de biodiversidad de la zona que hayas elegido aunque no la uses para la segmentación**. Para ello ten en cuenta lo siguiente:
 
-- [Este](https://github.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/raw/2025_2026/geoinfo/vegetacion_sierra_bermeja.zip) enlace contiene un mapa de vegetación de Sierra Bermeja. Recuerda que en este caso deberás de construir un mapa de vegetación usando los polígonos del mapa anterior como "subrrogados" de las comunidades ecológicas. Si decides hacer el trabajo de cualquier otra zona del mundo, deberás de encontrar un mapa de vegetación equivalente. Si tu zona está en Andalucía, te sugerimos que busques en la [REDIAM](https://portalrediam.cica.es/descargas/index.php/s/mxHMWXyHfrCxyNK?dir=/)
+- [Este](https://github.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/raw/2026_2027/geoinfo/vegetacion_sierra_bermeja.zip) enlace contiene un mapa de vegetación de Sierra Bermeja. Recuerda que en este caso deberás de construir un mapa de vegetación usando los polígonos del mapa anterior como "subrrogados" de las comunidades ecológicas. Si decides hacer el trabajo de cualquier otra zona del mundo, deberás de encontrar un mapa de vegetación equivalente. Si tu zona está en Andalucía, te sugerimos que busques en la [REDIAM](https://portalrediam.cica.es/descargas/index.php/s/mxHMWXyHfrCxyNK?dir=/)
 - Descarga todos los datos de presencia de especies en la zona de estudio en el portal de [GBIF](https://www.gbif.org/). En [este](https://youtu.be/6OOusJU4ljs?t=1456) vídeo puedes ver cómo se hace eso. El vídeo es muy largo, así que no avances más allá de donde se explica este asunto. Comprobarás que el mapa que tiene GBIF para descargar los datos es poco amigable. Así que te costará un poco encontrar la zona de estudio. Esta zona se encuentra en el extremo occidental de la costa mediterránea andaluza, a pocos kilómetros de la costa. La siguiente imagen muestra una visualización aproximada de la zona que has de seleccionar con la herramienta del portal de GBIF. Fíjate en las referencias geográficas del mapa para seleccionar tú una zona parecida: ciudad de Estepona al sur, embalses al norte y al oeste de la zona, etc.
 
-![contorno_gbif](https://raw.githubusercontent.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/2025_2026/imagenes/contorno_zona_gbif.png)
+![contorno_gbif](https://raw.githubusercontent.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/2026_2027/imagenes/contorno_zona_gbif.png)
 
 
 
