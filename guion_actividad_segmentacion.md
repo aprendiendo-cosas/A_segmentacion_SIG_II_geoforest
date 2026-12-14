@@ -7,7 +7,7 @@
 >+ **_Asignatura_** : SIG II (Máster GEOFOREST). 
 >+ **_Autores_**: Antonio J. Molina Herrera (o22mohea@uco.es), Antonio Jesús Ariza Salamanca (o32arsaa@uco.es) y Curro Bonet-García (fjbonet@uco.es)
 
-
+![portada]((https://raw.githubusercontent.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/main/imagenes/portada.png))
 
 
 ## Objetivos
@@ -60,7 +60,7 @@ Deberás de crear un flujograma con tu propuesta de procesos para satisfacer la 
 
 **2. Obtención de un mapa de biodiversidad de la zona elegida**
 
-El hecho de que hablemos aquí de esta variable no quiere decir que debas de usarla obligatoriamente. Es tu elección. Aquí solo te damos indicaciones para que la consideres en tu estudio. Lo que sí tendrás que hacer es generar el mapa de biodiversidad de la zona que hayas elegido aunque no la uses para la segmentación. Para ello ten en cuenta lo siguiente:
+El hecho de que hablemos aquí de esta variable no quiere decir que debas de usarla obligatoriamente. Es tu elección. Aquí solo te damos indicaciones para que la consideres en tu estudio. **Lo que sí tendrás que hacer es generar el mapa de biodiversidad de la zona que hayas elegido aunque no la uses para la segmentación**. Para ello ten en cuenta lo siguiente:
 
 - [Este](https://github.com/aprendiendo-cosas/A_segmentacion_SIG_II_geoforest/raw/2025_2026/geoinfo/vegetacion_sierra_bermeja.zip) enlace contiene un mapa de vegetación de Sierra Bermeja. Recuerda que en este caso deberás de construir un mapa de vegetación usando los polígonos del mapa anterior como "subrrogados" de las comunidades ecológicas. Si decides hacer el trabajo de cualquier otra zona del mundo, deberás de encontrar un mapa de vegetación equivalente. Si tu zona está en Andalucía, te sugerimos que busques en la [REDIAM](https://portalrediam.cica.es/descargas/index.php/s/mxHMWXyHfrCxyNK?dir=/)
 - Descarga todos los datos de presencia de especies en la zona de estudio en el portal de [GBIF](https://www.gbif.org/). En [este](https://youtu.be/6OOusJU4ljs?t=1456) vídeo puedes ver cómo se hace eso. El vídeo es muy largo, así que no avances más allá de donde se explica este asunto. Comprobarás que el mapa que tiene GBIF para descargar los datos es poco amigable. Así que te costará un poco encontrar la zona de estudio. Esta zona se encuentra en el extremo occidental de la costa mediterránea andaluza, a pocos kilómetros de la costa. La siguiente imagen muestra una visualización aproximada de la zona que has de seleccionar con la herramienta del portal de GBIF. Fíjate en las referencias geográficas del mapa para seleccionar tú una zona parecida: ciudad de Estepona al sur, embalses al norte y al oeste de la zona, etc.
@@ -129,28 +129,24 @@ Además, os recomendamos que trabajéis juntos y que os ayudéis entre vosotros.
 
 Para evaluar y calificar el ejercicio realizado se utilizará una rúbrica que consta de los criterios y niveles que se muestran a continuación:
 
-+ **Criterio 1: Flujo de trabajo presentado**. Este criterio pretende evaluar si el estudiante ha adquirido visión de conjunto suficiente como para resumir en un único esquema los procesos ejecutados.
-
++ **Criterio 1: Flujo de trabajo presentado (21,6% de la nota)**. Este criterio pretende evaluar si el estudiante ha adquirido visión de conjunto suficiente como para resumir en un único esquema los procesos ejecutados.
   + No entrega flujo de trabajo o éste carece de sentido alguno: **0**
   + El flujo de trabajo no contiene los elementos básicos para ser entendido y aplicado: **1**
   + En el esquema aparecen los elementos fundamentales de los procedimientos realizados: **2**
   + Excelente diagrama que muestra con detalle todos los elementos y procedimientos de análisis, y/o incorpora detalles novedosos: **3**
-
-+ **Criterio 2: Comprensión de los procesos ecológicos y forestales subyacentes**. Este criterio evalúa en qué medida el estudiante ha entendido los conceptos teóricos que sustentan las técnicas aplicadas. Esto se evaluará en función de la justificación de la selección de variables y su procesamiento. 
-
+  
++ **Criterio 2: Comprensión de los procesos ecológicos y forestales subyacentes (35% de la nota)**. Este criterio evalúa en qué medida el estudiante ha entendido los conceptos teóricos que sustentan las técnicas aplicadas. Esto se evaluará en función de la justificación de la selección de variables y su procesamiento. 
   + En el texto descriptivo no hay mención alguna a conceptos ecológicos o forestales: **0**
   + En el texto descriptivo se mencionan algunos conceptos ecológicos o forestales, pero no se elaboran adecuadamente: **1**
   + Buena comprensión de los procesos ecológicos y forestales. Se describen bien los procesos estudiados en las sesiones teórico-prácticas. **2**
   + Excelente comprensión de los conceptos teóricos o incorpora algún concepto nuevo no visto en clase. **3**
-+ **Criterio 3: Manejo de técnicas de procesamiento de información ambiental**
-
++ **Criterio 3: Manejo de técnicas de procesamiento de información ambiental (21,6% de la nota)**
   + El estudiante no ha conseguido realizar los análisis requeridos: **0**
   + No ha finalizado el trabajo aunque hay información parcial: **1**
   + El estudiante ha conseguido finalizar los procesos requeridos pero el resultado final es poco coherente temáticamente: **2**
   + Los resultados denotan que el estudiante ha ejecutado con solvencia todos los procedimientos requeridos. Además lo ha documentado y ha experimentado con métodos diferentes: **3**
-
-+ **Criterio 4: Presentación del trabajo**
-
+  
++ **Criterio 4: Presentación del trabajo (21,6% de la nota)**
   + No entrega o la presentación es muy deficiente: **0**
   + El trabajo está desordenado, mal maquetado o tiene problemas importantes de diseño: **1**
   + La presentación es aceptable aunque mejorable: **2**
